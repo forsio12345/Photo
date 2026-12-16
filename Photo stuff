@@ -3,5 +3,10 @@
   "author": "forsio",
   "license": "CEA",
   "version": "1.0.0",
-  "updater": "this is where you put your raw.githubusercontent.com link, if you ever want to update your theme just bump the version number up"
+  "updater": "https://raw.githubusercontent.com/forsio12345/Photo/refs/heads/main/Photo%20stuff"
+}
+{
+  "url": "https://github.com/forsio12345/Photo/blob/main/wall_04_kafka_9x16.png",
+  "overlay_alpha": "150",
+  "blur_radius": "0"
 }
