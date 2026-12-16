@@ -1,0 +1,7 @@
+{
+  "name": "kafka",
+  "author": "forsio",
+  "license": "CEA",
+  "version": "1.0.0",
+  "updater": "this is where you put your raw.githubusercontent.com link, if you ever want to update your theme just bump the version number up"
+}
